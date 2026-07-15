@@ -1,0 +1,1 @@
+export { ClassesManagementNameFormatter } from './NameColumnFormatter';
